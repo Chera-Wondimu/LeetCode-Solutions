@@ -136,6 +136,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 | [1054-distant-barcodes](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1054-distant-barcodes) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1189-maximum-number-of-balloons](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1189-maximum-number-of-balloons) |
+| [1202-smallest-string-with-swaps](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1331-rank-transform-of-an-array) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1357-apply-discount-every-n-orders](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
@@ -262,6 +263,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1189-maximum-number-of-balloons](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1189-maximum-number-of-balloons) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1859-sorting-the-sentence](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1859-sorting-the-sentence) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
@@ -404,6 +406,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 | [1089-duplicate-zeros](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1089-duplicate-zeros) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1200-minimum-absolute-difference](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1200-minimum-absolute-difference) |
+| [1202-smallest-string-with-swaps](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1288-remove-covered-intervals](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1288-remove-covered-intervals) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1301-number-of-paths-with-max-score](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1301-number-of-paths-with-max-score) |
@@ -510,6 +513,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 | [1051-height-checker](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1051-height-checker) |
 | [1054-distant-barcodes](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1054-distant-barcodes) |
 | [1200-minimum-absolute-difference](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1200-minimum-absolute-difference) |
+| [1202-smallest-string-with-swaps](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1288-remove-covered-intervals](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1331-rank-transform-of-an-array) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
@@ -637,6 +641,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 | [0463-island-perimeter](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0463-island-perimeter) |
 | [0565-array-nesting](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0565-array-nesting) |
 | [0733-flood-fill](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0733-flood-fill) |
+| [1202-smallest-string-with-swaps](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2685-count-the-number-of-complete-components](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/3310-remove-methods-from-project) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -651,6 +656,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 | [0322-coin-change](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0322-coin-change) |
 | [0463-island-perimeter](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0463-island-perimeter) |
 | [0733-flood-fill](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0733-flood-fill) |
+| [1202-smallest-string-with-swaps](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2685-count-the-number-of-complete-components](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2685-count-the-number-of-complete-components) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -831,6 +837,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0200-number-of-islands) |
+| [1202-smallest-string-with-swaps](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2076-process-restricted-friend-requests](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 | [2685-count-the-number-of-complete-components](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2685-count-the-number-of-complete-components) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2812-find-the-safest-path-in-a-grid) |
