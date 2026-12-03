@@ -646,6 +646,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 | [0565-array-nesting](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0565-array-nesting) |
 | [0733-flood-fill](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0733-flood-fill) |
 | [1202-smallest-string-with-swaps](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2685-count-the-number-of-complete-components](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/3310-remove-methods-from-project) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -661,6 +662,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 | [0463-island-perimeter](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0463-island-perimeter) |
 | [0733-flood-fill](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0733-flood-fill) |
 | [1202-smallest-string-with-swaps](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2685-count-the-number-of-complete-components](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2685-count-the-number-of-complete-components) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -868,6 +870,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 | [2685-count-the-number-of-complete-components](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2685-count-the-number-of-complete-components) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -973,4 +976,12 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
