@@ -108,6 +108,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 | [0041-first-missing-positive](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0127-word-ladder](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0127-word-ladder) |
+| [0142-linked-list-cycle-ii](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0205-isomorphic-strings) |
@@ -168,6 +169,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0142-linked-list-cycle-ii](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0203-remove-linked-list-elements) |
@@ -184,6 +186,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
+| [0142-linked-list-cycle-ii](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
@@ -962,6 +965,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
+| [0142-linked-list-cycle-ii](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0287-find-the-duplicate-number](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 ## Bubble Sort
 |  |
