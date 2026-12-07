@@ -1,16 +1,16 @@
 class Solution:
     def combinationSum(self, candidates: List[int], target: int) -> List[List[int]]:
         result = []
-        def backtrack(start, remaining, path):
-            if remaining == 0:
+        path = []
+        def solve(index, total):
+            if total == target:
                 result.append(path[:])
                 return
-            if remaining < 0:
+            if index == len(candidates) or total > target:
                 return
-            for i in range(start, len(candidates)):
-                path.append(candidates[i])
-                backtrack(i, remaining - candidates[i], path) 
-                path.pop()
-        backtrack(0, target, [])
+            path.append(candidates[index])
+            solve(index, total + candidates[index])
+            path.pop()
+            solve(index + 1, total)
+        solve(0, 0)
         return result
-        
