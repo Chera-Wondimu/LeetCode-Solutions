@@ -148,6 +148,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 | [1636-sort-array-by-increasing-frequency](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2248-intersection-of-multiple-arrays](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2248-intersection-of-multiple-arrays) |
+| [2301-match-substring-after-replacement](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2465-number-of-distinct-averages](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2465-number-of-distinct-averages) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -275,6 +276,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2269-find-the-k-beauty-of-a-number) |
+| [2301-match-substring-after-replacement](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -449,6 +451,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 | [2215-find-the-difference-of-two-arrays](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2248-intersection-of-multiple-arrays](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2248-intersection-of-multiple-arrays) |
 | [2256-minimum-average-difference](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2465-number-of-distinct-averages](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2465-number-of-distinct-averages) |
 | [2553-separate-the-digits-in-an-array](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2553-separate-the-digits-in-an-array) |
@@ -858,6 +861,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0796-rotate-string) |
+| [2301-match-substring-after-replacement](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
 ## Interactive
 |  |
 | ------- |
