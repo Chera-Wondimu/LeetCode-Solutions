@@ -1,22 +1,29 @@
-# Definition for singly-linked list.
-# class ListNode:
-#     def __init__(self, val=0, next=None):
-#         self.val = val
-#         self.next = next
 class Solution:
     def sortList(self, head: Optional[ListNode]) -> Optional[ListNode]:
-        arr = []
-        cur = head
-        while cur:
-            arr.append(cur.val)
-            cur = cur.next
-        arr.sort()
-        cur = head
-        i = 0
-        while cur:
-            cur.val = arr[i]
-            i += 1
-            cur = cur.next
-        return head
-       
+        if not head or not head.next:
+            return head
+        then = head
+        now = head.next
+        while now and now.next:
+            then = then.next
+            now = now.next.next
+        mid = then.next
+        then.next = None
+        left = self.sortList(head)
+        right = self.sortList(mid)
+        return self.merge(left, right)
+    def merge(self, left, right):
+        me = ListNode(0)
+        curr = me
+        while left and right:
+            if left.val <= right.val:
+                curr.next = left
+                left = left.next
+            else:
+                curr.next = right
+                right = right.next
+            curr = curr.next
+        curr.next = left if left else right
+        return me.next
+
         
