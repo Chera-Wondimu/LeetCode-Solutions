@@ -456,6 +456,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [1992-find-all-groups-of-farmland](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2225-find-players-with-zero-or-one-losses) |
@@ -754,6 +755,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 | [0856-score-of-parentheses](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Recursion
 |  |
@@ -772,6 +774,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 | ------- |
 | [0402-remove-k-digits](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0402-remove-k-digits) |
 | [0739-daily-temperatures](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
+| [2104-sum-of-subarray-ranges](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Greedy
 |  |
 | ------- |
