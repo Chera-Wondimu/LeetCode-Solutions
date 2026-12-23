@@ -149,6 +149,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 | [2215-find-the-difference-of-two-arrays](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2248-intersection-of-multiple-arrays](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2248-intersection-of-multiple-arrays) |
+| [2262-total-appeal-of-a-string](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2465-number-of-distinct-averages](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2465-number-of-distinct-averages) |
@@ -282,6 +283,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2262-total-appeal-of-a-string](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2301-match-substring-after-replacement](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -651,6 +653,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2262-total-appeal-of-a-string](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/3534-path-existence-queries-in-a-graph-ii) |
