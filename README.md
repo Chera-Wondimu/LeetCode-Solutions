@@ -81,6 +81,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 | [0162-find-peak-element](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0327-count-of-range-sum](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0327-count-of-range-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
@@ -901,6 +902,7 @@ The solutions are in Python and JavaScript , and automatically synced from Leetc
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/cherawondimu17-pixel/LeetCode-Solutions/tree/master/0374-guess-number-higher-or-lower) |
 ## Union-Find
 |  |
